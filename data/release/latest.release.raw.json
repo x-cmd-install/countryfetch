@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 5430272,
       "digest": "sha256:f03c49dd931f288f947f116094f0fe926caf2921a0cd194f0f5d99bdbf226f83",
-      "download_count": 63,
+      "download_count": 64,
       "created_at": "2025-06-04T12:39:08Z",
       "updated_at": "2025-06-04T12:39:08Z",
       "browser_download_url": "https://github.com/nik-rev/countryfetch/releases/download/v0.2.0/countryfetch-x86_64-pc-windows-msvc-update"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 2942748,
       "digest": "sha256:bc200619607dc318765a6e709f70e28de4d00bc9e455c00b470cf584ddcb0e69",
-      "download_count": 457,
+      "download_count": 460,
       "created_at": "2025-06-04T12:39:08Z",
       "updated_at": "2025-06-04T12:39:09Z",
       "browser_download_url": "https://github.com/nik-rev/countryfetch/releases/download/v0.2.0/countryfetch-x86_64-unknown-linux-gnu.tar.xz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 112,
       "digest": "sha256:a9d772437249fb5ad4a3edabab984ce898235d827c5c2b359041d9b188545ee3",
-      "download_count": 28,
+      "download_count": 29,
       "created_at": "2025-06-04T12:39:08Z",
       "updated_at": "2025-06-04T12:39:09Z",
       "browser_download_url": "https://github.com/nik-rev/countryfetch/releases/download/v0.2.0/countryfetch-x86_64-unknown-linux-gnu.tar.xz.sha256"
