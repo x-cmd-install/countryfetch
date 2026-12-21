@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 6264968,
       "digest": "sha256:70e6fe3add39941c0af1f2c505a2cf88e9d55e538a481021bad5b9625267adcf",
-      "download_count": 41,
+      "download_count": 42,
       "created_at": "2025-06-04T12:39:07Z",
       "updated_at": "2025-06-04T12:39:08Z",
       "browser_download_url": "https://github.com/nik-rev/countryfetch/releases/download/v0.2.0/countryfetch-aarch64-apple-darwin-update"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 20273,
       "digest": "sha256:f8d78998e2958b44135f36817749c1f5778277dc284ca9888a28e4d8aa5c04ce",
-      "download_count": 69,
+      "download_count": 70,
       "created_at": "2025-06-04T12:39:07Z",
       "updated_at": "2025-06-04T12:39:07Z",
       "browser_download_url": "https://github.com/nik-rev/countryfetch/releases/download/v0.2.0/countryfetch-installer.ps1"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 44933,
       "digest": "sha256:035f92052ff710e8c7ab27072009f1bc29b39b3790d2e9c8bab723efb8dee682",
-      "download_count": 335,
+      "download_count": 336,
       "created_at": "2025-06-04T12:39:07Z",
       "updated_at": "2025-06-04T12:39:07Z",
       "browser_download_url": "https://github.com/nik-rev/countryfetch/releases/download/v0.2.0/countryfetch-installer.sh"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 6456096,
       "digest": "sha256:e02dc8ae706864bc406361b08410b8c2c87a628f8e4321a757931c86ae24e0af",
-      "download_count": 21,
+      "download_count": 22,
       "created_at": "2025-06-04T12:39:07Z",
       "updated_at": "2025-06-04T12:39:08Z",
       "browser_download_url": "https://github.com/nik-rev/countryfetch/releases/download/v0.2.0/countryfetch-x86_64-apple-darwin-update"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 107,
       "digest": "sha256:847c7461978f82983d21a73132bb6fc75ce9a7025fb78837ca5704e00e7afc93",
-      "download_count": 18,
+      "download_count": 19,
       "created_at": "2025-06-04T12:39:08Z",
       "updated_at": "2025-06-04T12:39:08Z",
       "browser_download_url": "https://github.com/nik-rev/countryfetch/releases/download/v0.2.0/countryfetch-x86_64-pc-windows-msvc.zip.sha256"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 2942748,
       "digest": "sha256:bc200619607dc318765a6e709f70e28de4d00bc9e455c00b470cf584ddcb0e69",
-      "download_count": 499,
+      "download_count": 500,
       "created_at": "2025-06-04T12:39:08Z",
       "updated_at": "2025-06-04T12:39:09Z",
       "browser_download_url": "https://github.com/nik-rev/countryfetch/releases/download/v0.2.0/countryfetch-x86_64-unknown-linux-gnu.tar.xz"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 20613,
       "digest": "sha256:d7a1667ab7fb0aa4f26d9112d25e3a83d9730db06bdd25e4288c5faf483aa7d4",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2025-06-04T12:39:08Z",
       "updated_at": "2025-06-04T12:39:09Z",
       "browser_download_url": "https://github.com/nik-rev/countryfetch/releases/download/v0.2.0/dist-manifest.json"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 511,
       "digest": "sha256:6e5af486b1ce9b8bcdf8bcbe9e991b56b15b0adc8ca39e1c3c350e38560c993f",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2025-06-04T12:39:09Z",
       "updated_at": "2025-06-04T12:39:09Z",
       "browser_download_url": "https://github.com/nik-rev/countryfetch/releases/download/v0.2.0/sha256.sum"
