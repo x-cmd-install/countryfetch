@@ -35,7 +35,7 @@ Total: **2,834** lines of code across **12** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 283 · **Forks**: 9 · **Open issues**: 19 · **Contributors**: 7
+- **Stars**: 284 · **Forks**: 9 · **Open issues**: 19 · **Contributors**: 7
 
 ## Totals (cumulative)
 
@@ -45,12 +45,12 @@ Total: **2,834** lines of code across **12** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-26 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 360d | 2025-12-28 | 0 | 0 | 0 | 0 | 2 | 15 |
-| last720d | 2025-01-02 | 6 | 22 | 0 | 14 | 5 | 160 |
+| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-25 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-25 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-27 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 360d | 2025-12-29 | 0 | 0 | 0 | 0 | 2 | 15 |
+| last720d | 2025-01-03 | 6 | 22 | 0 | 14 | 5 | 160 |
 
 ## Release assets
 
@@ -76,15 +76,6 @@ Total: **2,834** lines of code across **12** files in the top 5 languages.
 | [source.tar.gz](https://github.com/nik-rev/countryfetch/releases/download/v0.2.0/source.tar.gz) | 271.9 KiB | `native/unknown` |
 | [source.tar.gz.sha256](https://github.com/nik-rev/countryfetch/releases/download/v0.2.0/source.tar.gz.sha256) | 81 B | `other` |
 
-## Distribution status
-
-Reported by **15** distros on [repology.org](https://repology.org/project/countryfetch). **14** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.2.0` | ✅ latest |
-| Nix unstable | `0.2.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for countryfetch lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `countryfetch` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -94,4 +85,4 @@ Install metadata for countryfetch lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:47:28Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:44:32Z._
